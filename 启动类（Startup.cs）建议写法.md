@@ -1,4 +1,3 @@
-```csharp
 using blqw;
 using Microsoft.Extensions.DependencyInjection;
 using System;
@@ -7,6 +6,7 @@ using System.Threading;
 [assembly: AssemblyStartup(typeof(Startup))]
 static class Startup
 {
+    #region hide
     /// <summary>
     /// 服务提供程序
     /// </summary>
@@ -65,6 +65,7 @@ static class Startup
     /// </summary>
     public static IServiceProvider ServiceProvider => _serviceProvider ?? Initiative();
 
+    #endregion
 
     /// <summary>
     /// 配置服务
@@ -87,7 +88,4 @@ static class Startup
         }
         //TODO: 这里获取服务
     }
-
 }
-
-```
