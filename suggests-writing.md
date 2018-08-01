@@ -1,3 +1,4 @@
+启动类建议写法
 ```csharp
 using blqw;
 using Microsoft.Extensions.DependencyInjection;
