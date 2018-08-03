@@ -1,3 +1,4 @@
+```cs
 using blqw;
 using Microsoft.Extensions.DependencyInjection;
 using System;
@@ -89,3 +90,4 @@ static class Startup
         //TODO: 这里获取服务
     }
 }
+```
